@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Talking - בית ספר לאנגלית</title>
-<meta name="description" content="Talking - בית ספר לאנגלית בזום. קורסים למתחילים, אנגלית עסקית, הכנה ל-IELTS ועוד.">
-<meta property="og:title" content="Talking - בית ספר לאנגלית">
-<meta property="og:description" content="למדו אנגלית מהבית עם מורים מקצועיים בזום">
+<title>Talking - לימוד אנגלית אונליין | המעטפת המושלמת לשיפור האנגלית</title>
+<meta name="description" content="Talking - לימוד אנגלית אונליין עם מורים דוברי שפת אם. שיעורים אחד-על-אחד, לו״ז גמיש, תכנית אישית. +10,000 תלמידים מרוצים.">
+<meta property="og:title" content="Talking - לימוד אנגלית אונליין">
+<meta property="og:description" content="מפסיקים לתרגם בראש. למדו אנגלית עם מורים דוברי שפת אם, בלייב, מכל מקום.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -265,7 +265,7 @@ textarea{resize:vertical;min-height:80px}
       <div class="tk-nl" onclick="go('about')" data-p="about">אודות</div>
       <div class="tk-nl" onclick="go('contact')" data-p="contact">צור קשר</div>
       <button class="tk-tbtn" onclick="toggleTheme()" title="מצב כהה/בהיר">🌙</button>
-      <button class="tk-nav-cta" onclick="go('register')">הרשמה לקורס</button>
+      <button class="tk-nav-cta" onclick="go('register')">שיעור היכרות חינם</button>
     </div>
     <div class="tk-ham" onclick="toggleMob()"><span></span><span></span><span></span></div>
   </div>
@@ -275,7 +275,7 @@ textarea{resize:vertical;min-height:80px}
   <div class="tk-nl" onclick="go('about');closeMob()">אודות</div>
   <div class="tk-nl" onclick="go('contact');closeMob()">צור קשר</div>
   <div class="tk-nl" onclick="toggleTheme();closeMob()">🌙 מצב כהה/בהיר</div>
-  <div class="tk-nl" onclick="go('register');closeMob()" style="color:var(--primary);font-weight:600">הרשמה לקורס</div>
+  <div class="tk-nl" onclick="go('register');closeMob()" style="color:var(--primary);font-weight:600">שיעור היכרות חינם</div>
   <div class="tk-nl" onclick="go('admin');closeMob()" style="font-size:12px;color:var(--text-m)">⚙️ ניהול</div>
 </div>
 
@@ -291,21 +291,46 @@ textarea{resize:vertical;min-height:80px}
 
 <script>
 // ===== CONFIG =====
-const C={schoolName:'Talking',tagline:'בית ספר לאנגלית בזום',phone:'050-0000000',email:'info@talking.co.il',whatsapp:'9720500000000',address:'שיעורים בזום מכל מקום',emailjs:{serviceId:'',templateId:'',publicKey:''},googleSheetsUrl:'',meshulam:{pageCode:'',apiKey:''}};
+const C={schoolName:'Talking',tagline:'המעטפת המושלמת לשיפור האנגלית',phone:'*9811',email:'info@talking.co.il',whatsapp:'972586531639',address:'דרך מנחם בגין 74, תל אביב-יפו',website:'https://talking.co.il',emailjs:{serviceId:'',templateId:'',publicKey:''},googleSheetsUrl:'',meshulam:{pageCode:'',apiKey:''}};
 
-// ===== DEMO DATA =====
+// ===== COURSES (real Talking offerings) =====
 const DEMO=[
-{id:'c1',name:'אנגלית למתחילים',emoji:'🌱',shortDesc:'קורס יסודות לאנשים ללא רקע או עם רקע בסיסי באנגלית',description:'קורס מקיף למתחילים שרוצים לבנות בסיס חזק באנגלית. נלמד דקדוק בסיסי, אוצר מילים יומיומי, קריאה, כתיבה ושיחה. השיעורים מותאמים לקצב שלכם עם תרגול אישי.',syllabus:['הכרות ומשפטים בסיסיים','זמנים: הווה פשוט והווה מתמשך','אוצר מילים: בית, משפחה, עבודה','קריאה והבנת טקסטים פשוטים','כתיבה: מיילים והודעות','שיחה חופשית מודרכת','זמנים: עבר פשוט ועתיד','פרויקט סיום - מצגת באנגלית'],price:1200,discountPrice:null,duration:'3 חודשים',schedule:'2 מפגשים בשבוע, 60 דקות',level:'beginner',levelText:'מתחילים',teacher:'צוות Talking',maxStudents:12,active:true,order:1},
-{id:'c2',name:'אנגלית עסקית',emoji:'💼',shortDesc:'מיילים, פגישות ומצגות באנגלית ברמה מקצועית',description:'קורס אנגלית עסקית מעשי שיכין אתכם לתקשורת מקצועית בינלאומית. נתרגל כתיבת מיילים, ניהול פגישות, מצגות, ומשא ומתן באנגלית עם דגש על ביטחון עצמי.',syllabus:['כתיבת מיילים מקצועיים','שיחות טלפון ו-Zoom באנגלית','הכנת מצגות עסקיות','אוצר מילים עסקי מתקדם','ניהול משא ומתן','ראיונות עבודה באנגלית','כתיבת דוחות וסיכומים','פרויקט סיום - מצגת עסקית'],price:1800,discountPrice:1500,duration:'2 חודשים',schedule:'2 מפגשים בשבוע, 75 דקות',level:'intermediate',levelText:'בינוני',teacher:'צוות Talking',maxStudents:10,active:true,order:2},
-{id:'c3',name:'הכנה ל-IELTS',emoji:'📝',shortDesc:'הכנה ממוקדת לבחינת IELTS עם תרגול אינטנסיבי',description:'קורס הכנה ממוקד לבחינת IELTS עם תרגול כל חלקי הבחינה: הקשבה, קריאה, כתיבה ודיבור. כולל מבחני הדמיה, טיפים ואסטרטגיות להשגת ציון גבוה.',syllabus:['הכרת מבנה הבחינה','Listening - אסטרטגיות הקשבה','Reading - טכניקות קריאה מהירה','Writing Task 1 - תיאור גרפים','Writing Task 2 - חיבור טיעוני','Speaking - תרגול ראיון','מבחני הדמיה מלאים','סיכום וטיפים אחרונים'],price:2200,discountPrice:1900,duration:'3 חודשים',schedule:'3 מפגשים בשבוע, 60 דקות',level:'advanced',levelText:'מתקדם',teacher:'צוות Talking',maxStudents:8,active:true,order:3},
-{id:'c4',name:'אנגלית לילדים',emoji:'🧒',shortDesc:'שיעורים מהנים ואינטראקטיביים לגילאי 8-14',description:'קורס אנגלית מהנה לילדים עם משחקים, שירים, סרטונים ופעילויות אינטראקטיביות. הילדים ילמדו אנגלית בצורה טבעית ומהנה עם דגש על דיבור וביטחון.',syllabus:['הכרות ומשחקי פתיחה','בעלי חיים, צבעים ומספרים','המשפחה שלי - שיחה','סיפורים ושירים באנגלית','תחביבים וספורט','משחקי תפקידים','פרויקטים יצירתיים','הצגת סיום'],price:800,discountPrice:null,duration:'מתמשך (חודשי)',schedule:'2 מפגשים בשבוע, 45 דקות',level:'kids',levelText:'ילדים',teacher:'צוות Talking',maxStudents:8,active:true,order:4},
-{id:'c5',name:'שיחות חופשיות',emoji:'💬',shortDesc:'שיפור דיבור, שטף והגייה עם שיחות על נושאים מגוונים',description:'מפגשי שיחה חופשית באנגלית לשיפור השטף והביטחון. כל מפגש מתמקד בנושא אחר עם אוצר מילים רלוונטי, תרגילי הגייה ומשוב אישי.',syllabus:['תרבות ונסיעות','חדשות ואקטואליה','טכנולוגיה ומדע','קולנוע וטלוויזיה','אוכל ובישול','דיבייט - נושאים שנויים במחלוקת'],price:900,discountPrice:750,duration:'6 מפגשים',schedule:'מפגש אחד בשבוע, 90 דקות',level:'intermediate',levelText:'בינוני',teacher:'צוות Talking',maxStudents:6,active:true,order:5}
+{id:'c1',name:'אנגלית מדוברת',emoji:'🗣️',shortDesc:'שיעורים אחד-על-אחד עם מורה דובר/ת שפת אם. שיפור שטף, הגייה וביטחון עצמי.',description:'שיעורי אנגלית מדוברת אישיים בלייב עם מורים דוברי שפת אם. כל שיעור מותאם אישית לרמה ולצרכים שלכם. תתרגלו שיחה אמיתית, תשפרו הגייה ותבנו ביטחון עצמי - מבלי לתרגם בראש.',syllabus:['הכרות ושיחה חופשית','אוצר מילים יומיומי','הגייה ואינטונציה','שיחה על נושאים מגוונים','תרגול סיטואציות יומיומיות','שיפור שטף ורהיטות','ביטויים וסלנג','משוב אישי ומעקב התקדמות'],price:0,discountPrice:null,duration:'חבילות שיעורים',schedule:'לו"ז גמיש - אתם בוחרים',level:'beginner',levelText:'כל הרמות',teacher:'מורים דוברי שפת אם',maxStudents:1,active:true,order:1,hasPackages:true},
+{id:'c2',name:'אנגלית עסקית',emoji:'💼',shortDesc:'תקשורת מקצועית באנגלית: מיילים, פגישות, מצגות וראיונות עבודה.',description:'קורס אנגלית עסקית מעשי שיכין אתכם לתקשורת מקצועית בינלאומית. תתרגלו כתיבת מיילים מקצועיים, ניהול פגישות וידאו באנגלית, הכנת מצגות, וראיונות עבודה - עם מורים דוברי שפת אם שמבינים את העולם העסקי.',syllabus:['כתיבת מיילים מקצועיים','שיחות Zoom ופגישות','הכנת מצגות עסקיות','אוצר מילים עסקי','ניהול משא ומתן','ראיונות עבודה באנגלית','נטוורקינג וקשרים עסקיים','משוב אישי ותיקון טעויות'],price:0,discountPrice:null,duration:'חבילות שיעורים',schedule:'לו"ז גמיש - אתם בוחרים',level:'intermediate',levelText:'בינוני-מתקדם',teacher:'מורים דוברי שפת אם',maxStudents:1,active:true,order:2,hasPackages:true},
+{id:'c3',name:'אנגלית לילדים',emoji:'🧒',shortDesc:'שיעורים מהנים ואינטראקטיביים לילדים עם מורים דוברי שפת אם.',description:'שיעורי אנגלית מהנים לילדים ונוער. המורים שלנו יודעים ליצור חוויית למידה מרתקת עם משחקים, שירים ושיחות, כך שהילדים לומדים אנגלית בצורה טבעית ונהנים מכל שיעור.',syllabus:['הכרות ומשחקי שפה','אוצר מילים מהנה','שירים ומשחקים באנגלית','סיפורים אינטראקטיביים','שיחות על תחביבים','פרויקטים יצירתיים','תרגול קריאה וכתיבה','בניית ביטחון בדיבור'],price:0,discountPrice:null,duration:'חבילות שיעורים',schedule:'לו"ז גמיש - אתם בוחרים',level:'kids',levelText:'ילדים ונוער',teacher:'מורים דוברי שפת אם',maxStudents:1,active:true,order:3,hasPackages:true},
+{id:'c4',name:'הכנה ל-TOEFL',emoji:'📝',shortDesc:'הכנה ממוקדת לבחינת TOEFL עם מורים מומחים וניסיון מוכח.',description:'קורס הכנה ממוקד לבחינת TOEFL עם תרגול כל חלקי הבחינה: הקשבה, קריאה, כתיבה ודיבור. כולל מבחני הדמיה, טיפים ואסטרטגיות להשגת הציון שאתם צריכים.',syllabus:['הכרת מבנה הבחינה','Reading - טכניקות קריאה','Listening - אסטרטגיות הקשבה','Speaking - תרגול ראיון','Writing - חיבורים אקדמיים','מבחני הדמיה מלאים','ניהול זמן בבחינה','טיפים אחרונים וסיכום'],price:0,discountPrice:null,duration:'חבילות שיעורים',schedule:'לו"ז גמיש - אתם בוחרים',level:'advanced',levelText:'מתקדם',teacher:'מורים דוברי שפת אם',maxStudents:1,active:true,order:4,hasPackages:true},
+{id:'c5',name:'הכנה לראיון עבודה',emoji:'🎯',shortDesc:'תרגול ממוקד לראיונות עבודה באנגלית - תגיעו מוכנים ובטוחים.',description:'הכנה מעשית לראיונות עבודה באנגלית. נתרגל שאלות נפוצות, סיפור הרקע המקצועי שלכם, שימוש באוצר מילים מרשים ובניית ביטחון. כולל סימולציות ראיון עם משוב מפורט.',syllabus:['Tell me about yourself','שאלות התנהגותיות (STAR)','ניהול שיחה על ניסיון מקצועי','שאלות ותשובות טכניות','שפת גוף ואינטונציה','סימולציות ראיון מלאות','משוב ותיקונים','טיפים אחרונים'],price:0,discountPrice:null,duration:'חבילות שיעורים',schedule:'לו"ז גמיש - אתם בוחרים',level:'intermediate',levelText:'בינוני-מתקדם',teacher:'מורים דוברי שפת אם',maxStudents:1,active:true,order:5,hasPackages:true},
+{id:'c6',name:'אנגלית למתחילים',emoji:'🌱',shortDesc:'מתחילים מאפס? הקורס שלנו יבנה לכם בסיס חזק עם מורה אישי/ת.',description:'קורס למתחילים שרוצים לבנות בסיס חזק באנגלית. מורה אישי/ת דובר/ת שפת אם ילווה אתכם צעד אחר צעד - מהמילים הראשונות ועד שיחה אמיתית.',syllabus:['אותיות, מילים ומשפטים בסיסיים','הכרות והצגה עצמית','זמנים: הווה ועבר','אוצר מילים יומיומי','קריאה והבנת טקסטים פשוטים','כתיבת הודעות ומיילים','שיחה מודרכת','בניית ביטחון בדיבור'],price:0,discountPrice:null,duration:'חבילות שיעורים',schedule:'לו"ז גמיש - אתם בוחרים',level:'beginner',levelText:'מתחילים',teacher:'מורים דוברי שפת אם',maxStudents:1,active:true,order:6,hasPackages:true}
 ];
+
+// ===== PACKAGES (pricing tiers) =====
+const PACKAGES=[
+{id:'pkg1',name:'חבילת התנסות',lessons:4,pricePerLesson:0,totalPrice:0,popular:false,features:['4 שיעורים אישיים','מורה דובר/ת שפת אם','לו"ז גמיש','גישה למערכת למידה 24/7']},
+{id:'pkg2',name:'חבילת התחלה',lessons:12,pricePerLesson:0,totalPrice:0,popular:false,features:['12 שיעורים אישיים','מורה אישי/ת וקבוע/ה','תכנית לימודים מותאמת','גישה למערכת למידה 24/7','מעקב התקדמות']},
+{id:'pkg3',name:'חבילת הצלחה',lessons:24,pricePerLesson:0,totalPrice:0,popular:true,features:['24 שיעורים אישיים','מורה אישי/ת וקבוע/ה','תכנית לימודים מותאמת','גישה למערכת למידה 24/7','מעקב התקדמות','שיעור ניסיון חינם']},
+{id:'pkg4',name:'חבילת מאסטר',lessons:48,pricePerLesson:0,totalPrice:0,popular:false,features:['48 שיעורים אישיים','מורה אישי/ת וקבוע/ה','תכנית לימודים מותאמת','גישה למערכת למידה 24/7','מעקב התקדמות','2 שיעורי ניסיון חינם','תעודת סיום']}
+];
+
+// ===== FAQ =====
+const FAQ=[
+{q:'איך לומדים אנגלית ב-Talking?',a:'לומדים בשיעורים אישיים בלייב, אחד-על-אחד, עם מורה דובר/ת שפת אם. השיעורים מתקיימים אונליין בשעות שנוחות לכם, ויש גם מערכת למידה עצמאית 24/7.'},
+{q:'מי המורים?',a:'צוות המורים מורכב כולו מדוברי אנגלית שפת אם עם תעודות הוראה בינלאומיות. כל מורה עובר תהליך מיון קפדני.'},
+{q:'מה הרמה הנדרשת?',a:'אין רמה נדרשת! יש לנו קורסים לכל הרמות - ממתחילים שאינם מדברים כלל ועד מתקדמים שרוצים לשפר את השטף.'},
+{q:'איך אוכל לדבר עם מורה שאינו דובר עברית?',a:'המורים שלנו מנוסים בהוראת אנגלית כשפה שנייה ויודעים לתקשר גם עם מתחילים מוחלטים. זה בדיוק הרעיון - אתם לומדים דרך חשיפה מלאה לאנגלית.'},
+{q:'האם מתאים לילדים?',a:'בהחלט! יש לנו תכנית מיוחדת לילדים ונוער עם מורים מתמחים, שיעורים מהנים ותכנים מותאמי גיל.'},
+{q:'איך בודקים את הרמה?',a:'בשיעור ההיכרות הראשון, המורה מעריך את הרמה שלכם ובונה תכנית לימודים מותאמת אישית.'},
+{q:'יש תעודת סיום?',a:'כן, בסיום חבילת לימודים מלאה ניתנת תעודת סיום מטעם Talking.'},
+{q:'מחיר וחבילות?',a:'המחירים מותאמים לחבילה שתבחרו. ככל שהחבילה גדולה יותר - המחיר לשיעור נמוך יותר. תוכלו לראות את כל החבילות באתר.'},
+{q:'אנגלית עסקית?',a:'יש לנו מסלול מיוחד לאנגלית עסקית - מיילים, פגישות, מצגות, משא ומתן וראיונות עבודה. המורים שלנו מגיעים מהעולם העסקי.'}
+];
+
 const DEMO_T=[
-{id:'t1',name:'דנה כ.',text:'הקורס שינה לי את החיים! אחרי 3 חודשים אני מדברת אנגלית בביטחון בעבודה.',rating:5,course:'אנגלית עסקית'},
-{id:'t2',name:'יוסי מ.',text:'המורים מעולים, השיעורים מהנים ומעשיים. ממליץ בחום!',rating:5,course:'אנגלית למתחילים'},
-{id:'t3',name:'מיכל ר.',text:'הבן שלי מחכה לשיעור כל שבוע. הוא כבר מדבר אנגלית עם החברים!',rating:5,course:'אנגלית לילדים'},
-{id:'t4',name:'אלון ש.',text:'הכנה מצוינת ל-IELTS. קיבלתי ציון 7.5 בזכות הקורס!',rating:5,course:'הכנה ל-IELTS'}
+{id:'t1',name:'Maayan B.',text:'ממליצה בחום על Talking English! השירות אדיב, מהיר ותמיד מוכנים לעזור. המורה שלי מעולה!',rating:5,course:'אנגלית מדוברת'},
+{id:'t2',name:'May D.',text:'אחרי חודשיים אני כבר מרגישה בנוח בפגישות עבודה באנגלית. שיעורים 1 על 1 זה בדיוק מה שהייתי צריכה.',rating:5,course:'אנגלית עסקית'},
+{id:'t3',name:'Ofek T.',text:'הבת שלי מחכה לשיעורים כל שבוע. המורה מדהימה ויודעת לעשות את השיעורים מהנים.',rating:5,course:'אנגלית לילדים'},
+{id:'t4',name:'Karin T.',text:'הגעתי ללא רקע ואחרי כמה חודשים אני מנהלת שיחות באנגלית. ממש עובד!',rating:5,course:'אנגלית למתחילים'},
+{id:'t5',name:'Tali D.',text:'הכנה מצוינת ל-TOEFL. המורה ידע בדיוק מה צריך ואיפה לשים דגש.',rating:5,course:'הכנה ל-TOEFL'},
+{id:'t6',name:'Daniela T.',text:'הלו"ז הגמיש מושלם בשבילי. אני לומדת בשעות שנוחות לי ולא מפספסת שיעורים.',rating:5,course:'אנגלית מדוברת'}
 ];
 
 // ===== STATE =====
@@ -327,14 +352,14 @@ function closeMob(){document.getElementById('tkMM').classList.remove('open')}
 
 // ===== ROUTER =====
 function go(h){window.location.hash=h}
-function getR(){const h=window.location.hash.replace('#','');if(!h||h==='home')return{p:'home'};if(h.startsWith('course/'))return{p:'course',id:h.split('/')[1]};if(h.startsWith('register'))return{p:'register',cid:h.split('/')[1]||''};if(h==='about')return{p:'about'};if(h==='contact')return{p:'contact'};if(h==='admin')return{p:'admin'};return{p:'home'}}
+function getR(){const h=window.location.hash.replace('#','');if(!h||h==='home')return{p:'home'};if(h.startsWith('course/'))return{p:'course',id:h.split('/')[1]};if(h.startsWith('register'))return{p:'register',cid:h.split('/')[1]||''};if(h.startsWith('buy/'))return{p:'buy',cid:h.split('/')[1]||'',pkg:h.split('/')[2]||''};if(h==='about')return{p:'about'};if(h==='contact')return{p:'contact'};if(h==='admin')return{p:'admin'};return{p:'home'}}
 function router(){
   const r=getR(),app=document.getElementById('tkApp'),ft=document.getElementById('tkFt');
   window.scrollTo({top:0});
   document.querySelectorAll('.tk-nl[data-p]').forEach(el=>el.classList.toggle('active',el.dataset.p===r.p));
   const isA=r.p==='admin';ft.style.display=isA?'none':'';document.getElementById('tkWF').style.display=isA?'none':'';
   if(r.p==='home')rHome(app);else if(r.p==='course')rDetail(app,r.id);else if(r.p==='register')rReg(app,r.cid);
-  else if(r.p==='about')rAbout(app);else if(r.p==='contact')rContact(app);else if(r.p==='admin')rAdmin(app);else rHome(app);
+  else if(r.p==='buy')rBuy(app,r.cid,r.pkg);else if(r.p==='about')rAbout(app);else if(r.p==='contact')rContact(app);else if(r.p==='admin')rAdmin(app);else rHome(app);
   rFooter();updWA();
 }
 window.addEventListener('hashchange',router);
@@ -344,35 +369,65 @@ function rHome(app){
   const ac=courses.filter(c=>c.active).sort((a,b)=>a.order-b.order);
   app.innerHTML=`
 <div class="tk-hero"><div class="tk-hero-i">
-  <div class="tk-hbadge">🎓 ${esc(C.schoolName)}</div>
-  <h1>למדו אנגלית <em>מהבית</em><br>עם מורים מקצועיים</h1>
-  <div class="tk-hsub">שיעורים אישיים וקבוצתיים בזום, מותאמים לרמה ולקצב שלכם. מהצעד הראשון ועד שטף מלא.</div>
+  <div class="tk-hbadge">+10,000 תלמידים מרוצים</div>
+  <h1>מפסיקים <em>לתרגם בראש</em><br>לימוד אנגלית אונליין</h1>
+  <div class="tk-hsub">שיעורים אישיים 1-על-1 עם מורים דוברי שפת אם. לו"ז גמיש, תכנית אישית, ומערכת למידה 24/7.</div>
   <div class="tk-hbtns">
     <button class="tk-btn tk-bp" onclick="document.getElementById('tkC').scrollIntoView({behavior:'smooth'})">
-      <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>צפו בקורסים</button>
-    <button class="tk-btn tk-bs" onclick="go('register')">
-      <svg viewBox="0 0 24 24"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>הרשמה עכשיו</button>
+      <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>בחרו חבילה והתחילו</button>
+    <button class="tk-btn tk-bs" onclick="go('register')">תאמו שיעור היכרות חינם</button>
   </div>
 </div></div>
-<div class="tk-sec"><div class="tk-sh"><h2>למה Talking?</h2><p>מה שמבדיל אותנו מכל קורס אנגלית אחר</p><div class="tk-line"></div></div>
+<div class="tk-sec"><div class="tk-sh"><h2>למה Talking?</h2><p>הצטרפו לאלפי התלמידים שמשפרים איתנו את האנגלית</p><div class="tk-line"></div></div>
   <div class="tk-feats">
-    <div class="tk-feat"><div class="tk-fi">💻</div><h3>שיעורים בזום</h3><p>למדו מכל מקום, בנוחות מהבית או מהמשרד</p></div>
-    <div class="tk-feat"><div class="tk-fi">👨‍🏫</div><h3>מורים מקצועיים</h3><p>צוות מורים מנוסה עם תעודות הוראה והסמכות בינלאומיות</p></div>
-    <div class="tk-feat"><div class="tk-fi">🎯</div><h3>התאמה אישית</h3><p>קבוצות קטנות ושיעורים מותאמים לרמה ולצרכים שלכם</p></div>
-    <div class="tk-feat"><div class="tk-fi">📱</div><h3>גמישות מלאה</h3><p>בחרו שעות שמתאימות לכם, עם אפשרות להשלמה בהקלטות</p></div>
+    <div class="tk-feat"><div class="tk-fi">🗣️</div><h3>מורים דוברי שפת אם</h3><p>כל המורים שלנו דוברי אנגלית שפת אם עם תעודות הוראה בינלאומיות</p></div>
+    <div class="tk-feat"><div class="tk-fi">👤</div><h3>שיעורים 1-על-1</h3><p>שיעורים פרטיים בלייב - כל השיעור מוקדש רק לכם</p></div>
+    <div class="tk-feat"><div class="tk-fi">📅</div><h3>לו"ז אישי וגמיש</h3><p>אתם בוחרים מתי ללמוד - בוקר, צהריים או ערב</p></div>
+    <div class="tk-feat"><div class="tk-fi">📋</div><h3>תכנית לימודים אישית</h3><p>תכנית מותאמת לרמה, לקצב ולמטרות שלכם</p></div>
+    <div class="tk-feat"><div class="tk-fi">👨‍🏫</div><h3>מורה אישי וקבוע</h3><p>מורה אחד/ת שמלווה אתכם לאורך כל הדרך</p></div>
+    <div class="tk-feat"><div class="tk-fi">💻</div><h3>מערכת למידה 24/7</h3><p>גישה לפלטפורמה עם תרגילים, סרטונים וחומרי לימוד בכל שעה</p></div>
   </div>
 </div>
-<div class="tk-sec" id="tkC"><div class="tk-sh"><h2>הקורסים שלנו</h2><p>בחרו את הקורס המתאים לכם והתחילו ללמוד</p><div class="tk-line"></div></div>
+<div class="tk-sec" id="tkC"><div class="tk-sh"><h2>הקורסים שלנו</h2><p>בחרו את המסלול המתאים לכם</p><div class="tk-line"></div></div>
   <div class="tk-cgrid">${ac.map(c=>ccHTML(c)).join('')}</div>
+</div>
+<div class="tk-sec" id="tkPkg"><div class="tk-sh"><h2>חבילות שיעורים</h2><p>ככל שהחבילה גדולה יותר - המחיר לשיעור נמוך יותר</p><div class="tk-line"></div></div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px">
+    ${PACKAGES.map(pk=>`
+    <div style="background:var(--bg-card);border-radius:var(--r-lg);padding:28px 24px;box-shadow:var(--sh);border:${pk.popular?'2px solid var(--primary)':'1px solid var(--border)'};text-align:center;position:relative;transition:all var(--tr)"
+      onmouseover="this.style.transform='translateY(-6px)';this.style.boxShadow='var(--sh-xl)'" onmouseout="this.style.transform='';this.style.boxShadow='var(--sh)'">
+      ${pk.popular?'<div style="position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--primary);color:#fff;padding:4px 20px;border-radius:var(--r-full);font-size:12px;font-weight:600">הכי פופולרי</div>':''}
+      <h3 style="font-size:20px;font-weight:700;margin-bottom:4px">${esc(pk.name)}</h3>
+      <div style="font-size:14px;color:var(--text-sec);margin-bottom:16px">${pk.lessons} שיעורים אישיים</div>
+      <div style="font-size:${pk.totalPrice?'36px':'18px'};font-weight:900;color:var(--primary);margin-bottom:4px">${pk.totalPrice?fc(pk.totalPrice):'המחיר בהמשך'}</div>
+      ${pk.totalPrice&&pk.pricePerLesson?`<div style="font-size:13px;color:var(--text-m);margin-bottom:16px">${fc(pk.pricePerLesson)} לשיעור</div>`:'<div style="font-size:13px;color:var(--text-m);margin-bottom:16px">צרו קשר לפרטים</div>'}
+      <ul style="list-style:none;text-align:right;margin-bottom:20px">
+        ${pk.features.map(f=>`<li style="font-size:14px;color:var(--text-sec);padding:4px 0;display:flex;align-items:center;gap:8px"><span style="color:var(--success);font-weight:700">✓</span>${esc(f)}</li>`).join('')}
+      </ul>
+      <button class="tk-btn ${pk.popular?'tk-ba':'tk-bo'} tk-bf tk-bsm" onclick="go('buy/all/${pk.id}')">
+        ${pk.totalPrice?'רכישה עכשיו':'תאמו שיעור היכרות'}
+      </button>
+    </div>`).join('')}
+  </div>
 </div>
 <div class="tk-sec"><div class="tk-sh"><h2>מה התלמידים אומרים</h2><p>הצלחות אמיתיות של תלמידי Talking</p><div class="tk-line"></div></div>
   <div class="tk-tgrid">${testi.map(t=>`<div class="tk-tcard"><div class="stars">${'★'.repeat(t.rating)}${'☆'.repeat(5-t.rating)}</div><p>"${esc(t.text)}"</p><div class="author">${esc(t.name)}</div><div class="course">${esc(t.course)}</div></div>`).join('')}</div>
 </div>
+<div class="tk-sec"><div class="tk-sh"><h2>שאלות נפוצות</h2><div class="tk-line"></div></div>
+  <div style="display:flex;flex-direction:column;gap:10px;max-width:700px;margin:0 auto">
+    ${FAQ.map((f,i)=>`<div style="background:var(--bg-card);border-radius:var(--r);box-shadow:var(--sh);border:1px solid var(--border);overflow:hidden">
+      <div onclick="this.parentElement.classList.toggle('open');const b=this.nextElementSibling;b.style.maxHeight=b.style.maxHeight?'':''+b.scrollHeight+'px'" style="padding:16px 20px;display:flex;justify-content:space-between;align-items:center;cursor:pointer;font-weight:600;font-size:15px;gap:10px;user-select:none">
+        <span>${esc(f.q)}</span><span style="color:var(--primary);font-size:18px;transition:transform .3s">+</span>
+      </div>
+      <div style="max-height:0;overflow:hidden;transition:max-height .4s ease"><div style="padding:0 20px 18px;font-size:14px;color:var(--text-sec);line-height:1.8">${esc(f.a)}</div></div>
+    </div>`).join('')}
+  </div>
+</div>
 <div class="tk-sec"><div class="tk-cta">
   <h2>מוכנים להתחיל ללמוד אנגלית?</h2>
-  <p>השיעור הראשון עלינו - צרו קשר ונתאם שיעור ניסיון חינם!</p>
+  <p>תאמו שיעור היכרות חינם עם מורה דובר/ת שפת אם</p>
   <div style="display:flex;justify-content:center;gap:14px;flex-wrap:wrap;position:relative">
-    <button class="tk-btn tk-bp" onclick="go('register')">הרשמה לשיעור ניסיון</button>
+    <button class="tk-btn tk-bp" onclick="go('register')">תיאום שיעור היכרות חינם</button>
     <a class="tk-btn tk-bs" href="https://wa.me/${C.whatsapp}?text=${encodeURIComponent('היי, אשמח לשמוע על הקורסים שלכם!')}" target="_blank">💬 דברו איתנו בוואטסאפ</a>
   </div>
 </div></div>`;
@@ -380,7 +435,8 @@ function rHome(app){
 
 function ccHTML(c){
   const bc=c.level==='beginner'?'tk-lvl-b':c.level==='advanced'?'tk-lvl-a':c.level==='kids'?'tk-lvl-k':'tk-lvl-i';
-  return`<div class="tk-cc" onclick="go('course/${c.id}')"><div class="tk-cimg"><div class="tk-cemoji">${c.emoji}</div><span class="tk-cbadge ${bc}">${esc(c.levelText)}</span></div><div class="tk-cbody"><h3>${esc(c.name)}</h3><p>${esc(c.shortDesc)}</p><div class="tk-cmeta"><span>⏱ ${esc(c.duration)}</span><span>👥 עד ${c.maxStudents} תלמידים</span></div><div class="tk-cfoot"><div class="tk-cprice">${fc(c.discountPrice||c.price)}${c.discountPrice?`<span class="tk-old">${fc(c.price)}</span>`:''}</div><button class="tk-cbtn">פרטים נוספים</button></div></div></div>`;
+  const priceHTML=c.hasPackages?'<div class="tk-cprice" style="font-size:16px">חבילות שיעורים</div>':`<div class="tk-cprice">${fc(c.discountPrice||c.price)}${c.discountPrice?`<span class="tk-old">${fc(c.price)}</span>`:''}</div>`;
+  return`<div class="tk-cc" onclick="go('course/${c.id}')"><div class="tk-cimg"><div class="tk-cemoji">${c.emoji}</div><span class="tk-cbadge ${bc}">${esc(c.levelText)}</span></div><div class="tk-cbody"><h3>${esc(c.name)}</h3><p>${esc(c.shortDesc)}</p><div class="tk-cmeta"><span>👤 שיעור אישי 1-על-1</span><span>📅 ${esc(c.schedule)}</span></div><div class="tk-cfoot">${priceHTML}<button class="tk-cbtn">פרטים נוספים</button></div></div></div>`;
 }
 
 // ===== DETAIL =====
@@ -406,7 +462,8 @@ function rDetail(app,id){
       <div><span>רמה</span><strong>${esc(c.levelText)}</strong></div>
       <div><span>מיקום</span><strong>זום (אונליין)</strong></div>
     </div>
-    <button class="tk-btn tk-ba tk-bf" onclick="go('register/${c.id}')" style="margin-bottom:10px">📝 הרשמה לקורס</button>
+    <button class="tk-btn tk-ba tk-bf" onclick="go('buy/${c.id}/pkg3')" style="margin-bottom:10px">🛒 רכישת חבילה</button>
+    <button class="tk-btn tk-bo tk-bf tk-bsm" onclick="go('register/${c.id}')" style="margin-bottom:10px">📝 תאמו שיעור היכרות חינם</button>
     <a class="tk-btn tk-bw tk-bf tk-bsm" href="https://wa.me/${C.whatsapp}?text=${encodeURIComponent('היי, מעוניין/ת בקורס '+c.name+'. אשמח לשמוע פרטים!')}" target="_blank">💬 שאלות? דברו איתנו</a>
   </div></div></div>`;
 }
@@ -428,18 +485,108 @@ function rReg(app,cid){
   </form></div></div>`;
 }
 
+// ===== BUY / CHECKOUT =====
+function rBuy(app,cid,pkgId){
+  const c=cid&&cid!=='all'?courses.find(x=>x.id===cid):null;
+  const pk=PACKAGES.find(x=>x.id===pkgId)||PACKAGES[2];
+  const courseOpts=courses.filter(x=>x.active).map(x=>`<option value="${x.id}" ${x.id===cid?'selected':''}>${esc(x.name)}</option>`).join('');
+  const hasPrice=pk.totalPrice>0;
+
+  app.innerHTML=`<div class="tk-sec" style="max-width:700px;margin:0 auto">
+  <div style="text-align:center;margin-bottom:30px"><div class="tk-back" onclick="go('')" style="background:var(--primary-bg);color:var(--primary);display:inline-block;margin-bottom:16px">← חזרה לקורסים</div>
+  <h1 style="font-size:28px;font-weight:800;margin-bottom:6px">🛒 רכישת ${esc(pk.name)}</h1>
+  <p style="color:var(--text-sec)">${pk.lessons} שיעורים אישיים עם מורה דובר/ת שפת אם</p></div>
+
+  <div style="display:grid;grid-template-columns:1fr 300px;gap:24px">
+  <div class="tk-form" style="max-width:none">
+    <h2 style="font-size:20px;text-align:right">פרטים אישיים</h2>
+    <div class="sub" style="text-align:right">מלאו את הפרטים להשלמת הרכישה</div>
+    <form onsubmit="submitPurchase(event,'${pk.id}')">
+      <div class="tk-fr"><div class="tk-fg"><label>שם מלא <span class="req">*</span></label><input type="text" id="buyN" required placeholder="השם המלא שלכם"></div>
+      <div class="tk-fg"><label>טלפון <span class="req">*</span></label><input type="tel" id="buyP" required placeholder="050-0000000" dir="ltr"></div></div>
+      <div class="tk-fg"><label>אימייל <span class="req">*</span></label><input type="email" id="buyE" required placeholder="your@email.com" dir="ltr"></div>
+      <div class="tk-fg"><label>סוג קורס</label><select id="buyC"><option value="">כללי</option>${courseOpts}</select></div>
+      <div class="tk-fg"><label>רמת אנגלית נוכחית</label>
+        <select id="buyLvl"><option value="none">אני לא מדבר/ת כלל</option><option value="basic">מדבר/ת קצת</option><option value="inter">רמה בינונית</option><option value="adv">מדבר/ת טוב</option><option value="fluent">מדבר/ת מצוינת</option></select>
+      </div>
+      <div class="tk-fg"><label>הערות (אופציונלי)</label><textarea id="buyNt" rows="2" placeholder="ספרו לנו על המטרות שלכם..."></textarea></div>
+      ${hasPrice?`<button type="submit" class="tk-btn tk-ba tk-bf" style="font-size:18px;padding:16px">💳 לתשלום מאובטח - ${fc(pk.totalPrice)}</button>`
+      :`<button type="submit" class="tk-btn tk-ba tk-bf" style="font-size:18px;padding:16px">📩 שליחה ותיאום שיעור היכרות</button>`}
+      <p style="font-size:12px;color:var(--text-m);text-align:center;margin-top:12px">🔒 תשלום מאובטח בסליקה ישראלית. ניתן לבטל בכל עת.</p>
+    </form>
+  </div>
+
+  <div>
+    <div style="background:var(--bg-card);border-radius:var(--r-lg);padding:24px;box-shadow:var(--sh-md);border:1px solid var(--border);position:sticky;top:calc(var(--nav-h)+20px)">
+      <h3 style="font-size:18px;font-weight:700;margin-bottom:16px;text-align:center">סיכום הזמנה</h3>
+      <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--border)">
+        <div style="display:flex;justify-content:space-between;font-size:14px"><span>חבילה</span><strong>${esc(pk.name)}</strong></div>
+        <div style="display:flex;justify-content:space-between;font-size:14px"><span>שיעורים</span><strong>${pk.lessons} שיעורים</strong></div>
+        ${c?`<div style="display:flex;justify-content:space-between;font-size:14px"><span>מסלול</span><strong>${esc(c.name)}</strong></div>`:''}
+        <div style="display:flex;justify-content:space-between;font-size:14px"><span>מורה</span><strong>דובר/ת שפת אם</strong></div>
+        <div style="display:flex;justify-content:space-between;font-size:14px"><span>לו"ז</span><strong>גמיש - אתם בוחרים</strong></div>
+      </div>
+      ${hasPrice?`<div style="text-align:center"><div style="font-size:32px;font-weight:900;color:var(--primary)">${fc(pk.totalPrice)}</div>
+      ${pk.pricePerLesson?`<div style="font-size:13px;color:var(--text-m)">${fc(pk.pricePerLesson)} לשיעור</div>`:''}
+      </div>`:`<div style="text-align:center;font-size:16px;font-weight:600;color:var(--primary)">צרו קשר לפרטי מחיר</div>`}
+      <div style="margin-top:16px;font-size:13px;color:var(--text-sec);line-height:1.7">
+        <div>✓ מורה אישי/ת וקבוע/ה</div>
+        <div>✓ תכנית לימודים מותאמת</div>
+        <div>✓ גישה למערכת למידה 24/7</div>
+        <div>✓ ביטול בכל עת</div>
+      </div>
+    </div>
+    <div style="margin-top:16px;text-align:center">
+      <a href="https://wa.me/${C.whatsapp}?text=${encodeURIComponent('היי, מעוניין/ת ב'+pk.name+' ('+pk.lessons+' שיעורים). אשמח לפרטים!')}" target="_blank" style="font-size:14px;color:var(--whatsapp);font-weight:600;display:flex;align-items:center;justify-content:center;gap:6px">💬 צריכים עזרה? דברו איתנו</a>
+    </div>
+  </div>
+  </div></div>`;
+}
+
+function submitPurchase(e,pkgId){
+  e.preventDefault();
+  const n=document.getElementById('buyN').value.trim(),p=document.getElementById('buyP').value.trim(),em=document.getElementById('buyE').value.trim();
+  const ci=document.getElementById('buyC').value,lvl=document.getElementById('buyLvl').value,nt=document.getElementById('buyNt').value.trim();
+  if(!n||!p||!em){toast('נא למלא את כל השדות הנדרשים','error');return}
+  const pk=PACKAGES.find(x=>x.id===pkgId);
+  const co=ci?courses.find(c=>c.id===ci):null;
+  const lead={id:uid(),name:n,phone:p,email:em,courseId:ci,courseName:co?co.name:(pk?pk.name:''),notes:'חבילה: '+(pk?pk.name:'')+' | רמה: '+lvl+(nt?' | '+nt:''),status:'new',source:'purchase',createdAt:Date.now(),package:pkgId,level:lvl};
+  leads.push(lead);saveLd(lead);sendNot(lead);
+
+  // If Meshulam configured, redirect to payment
+  if(C.meshulam.pageCode&&pk&&pk.totalPrice>0){
+    window.open(`https://meshulam.co.il/purchase?pageCode=${C.meshulam.pageCode}&sum=${pk.totalPrice}&description=${encodeURIComponent(pk.name+' - '+pk.lessons+' שיעורים')}&full_name=${encodeURIComponent(n)}&phone=${encodeURIComponent(p)}&email=${encodeURIComponent(em)}`,'_blank');
+  }
+
+  // Show success
+  document.getElementById('tkApp').innerHTML=`<div class="tk-sec" style="max-width:600px;margin:0 auto;text-align:center">
+    <div class="tk-form" style="max-width:none">
+      <div class="tk-fsuc">
+        <div class="icon">🎉</div>
+        <h3 style="color:var(--primary)">תודה ${esc(n)}!</h3>
+        <p>${pk&&pk.totalPrice>0?'ההזמנה התקבלה. השלימו את התשלום בחלון שנפתח.':'קיבלנו את הפרטים שלכם.'}</p>
+        <p>נחזור אליכם תוך 24 שעות לתיאום שיעור ההיכרות הראשון.</p>
+        <div style="margin-top:24px;display:flex;flex-direction:column;gap:12px;align-items:center">
+          <a class="tk-btn tk-bw tk-bsm" href="https://wa.me/${C.whatsapp}?text=${encodeURIComponent('היי, רכשתי '+((pk||{}).name||'חבילה')+'. אשמח לתאם שיעור ראשון!')}" target="_blank">💬 תאמו שיעור ראשון בוואטסאפ</a>
+          <button class="tk-btn tk-bo tk-bsm" onclick="go('')">חזרה לדף הבית</button>
+        </div>
+      </div>
+    </div>
+  </div>`;
+}
+
 // ===== ABOUT =====
 function rAbout(app){
   app.innerHTML=`<div class="tk-sec" style="max-width:800px;margin:0 auto"><div class="tk-sh"><h2>אודות Talking</h2><p>הסיפור שלנו ולמה אנחנו עושים את מה שאנחנו עושים</p><div class="tk-line"></div></div>
   <div style="background:var(--bg-card);border-radius:var(--r-lg);padding:clamp(24px,4vw,40px);box-shadow:var(--sh);border:1px solid var(--border)">
-    <p style="font-size:16px;line-height:1.9;color:var(--text-sec);margin-bottom:20px"><strong style="color:var(--text)">Talking</strong> הוקם מתוך אמונה שכל אחד יכול ללמוד אנגלית - צריך רק את המורה הנכון, השיטה הנכונה, והסביבה הנכונה.</p>
-    <p style="font-size:16px;line-height:1.9;color:var(--text-sec);margin-bottom:20px">אנחנו מאמינים שלימוד שפה צריך להיות חוויה מהנה, נגישה ומעשית. לכן כל השיעורים שלנו מתקיימים בזום, בקבוצות קטנות, עם דגש על שיחה ותרגול אמיתי.</p>
-    <p style="font-size:16px;line-height:1.9;color:var(--text-sec);margin-bottom:30px">הצוות שלנו מורכב ממורים מוסמכים עם ניסיון בהוראת אנגלית כשפה שנייה, שמתאימים את השיעורים לצרכים האישיים של כל תלמיד.</p>
+    <p style="font-size:16px;line-height:1.9;color:var(--text-sec);margin-bottom:20px"><strong style="color:var(--text)">Talking</strong> - המעטפת המושלמת לשיפור האנגלית. אנחנו פלטפורמה מובילה ללימוד אנגלית אונליין עם מורים דוברי שפת אם.</p>
+    <p style="font-size:16px;line-height:1.9;color:var(--text-sec);margin-bottom:20px">אצלנו כל תלמיד/ה מקבל/ת מורה אישי/ת וקבוע/ה, תכנית לימודים מותאמת אישית, ולו"ז גמיש שמתאים לחיים שלכם. השיעורים מתקיימים בלייב, אחד-על-אחד, כך שכל דקה של השיעור מוקדשת רק לכם.</p>
+    <p style="font-size:16px;line-height:1.9;color:var(--text-sec);margin-bottom:30px">צוות המורים שלנו מורכב כולו מדוברי אנגלית שפת אם עם תעודות הוראה בינלאומיות וניסיון בהוראת אנגלית כשפה שנייה. בנוסף, יש לנו מערכת למידה אינטראקטיבית שזמינה 24/7.</p>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px;text-align:center">
-      <div><div style="font-size:36px;font-weight:800;color:var(--primary)">500+</div><div style="font-size:14px;color:var(--text-m)">תלמידים מרוצים</div></div>
-      <div><div style="font-size:36px;font-weight:800;color:var(--primary)">5+</div><div style="font-size:14px;color:var(--text-m)">שנות ניסיון</div></div>
-      <div><div style="font-size:36px;font-weight:800;color:var(--primary)">98%</div><div style="font-size:14px;color:var(--text-m)">שביעות רצון</div></div>
-      <div><div style="font-size:36px;font-weight:800;color:var(--primary)">10+</div><div style="font-size:14px;color:var(--text-m)">מורים מקצועיים</div></div>
+      <div><div style="font-size:36px;font-weight:800;color:var(--primary)">10,000+</div><div style="font-size:14px;color:var(--text-m)">תלמידים מרוצים</div></div>
+      <div><div style="font-size:36px;font-weight:800;color:var(--primary)">100%</div><div style="font-size:14px;color:var(--text-m)">מורים Native</div></div>
+      <div><div style="font-size:36px;font-weight:800;color:var(--primary)">24/7</div><div style="font-size:14px;color:var(--text-m)">מערכת למידה</div></div>
+      <div><div style="font-size:36px;font-weight:800;color:var(--primary)">1-על-1</div><div style="font-size:14px;color:var(--text-m)">שיעורים אישיים</div></div>
     </div>
   </div></div>`;
 }
@@ -451,6 +598,7 @@ function rContact(app){
     <a href="tel:${C.phone}" style="background:var(--bg-card);border-radius:var(--r);padding:20px;box-shadow:var(--sh);border:1px solid var(--border);display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit"><div style="width:48px;height:48px;border-radius:12px;background:var(--primary-bg);display:flex;align-items:center;justify-content:center;font-size:24px">📞</div><div><div style="font-weight:600">טלפון</div><div style="color:var(--text-sec);font-size:14px" dir="ltr">${esc(C.phone)}</div></div></a>
     <a href="mailto:${C.email}" style="background:var(--bg-card);border-radius:var(--r);padding:20px;box-shadow:var(--sh);border:1px solid var(--border);display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit"><div style="width:48px;height:48px;border-radius:12px;background:var(--primary-bg);display:flex;align-items:center;justify-content:center;font-size:24px">📧</div><div><div style="font-weight:600">אימייל</div><div style="color:var(--text-sec);font-size:14px" dir="ltr">${esc(C.email)}</div></div></a>
     <a href="https://wa.me/${C.whatsapp}" target="_blank" style="background:var(--bg-card);border-radius:var(--r);padding:20px;box-shadow:var(--sh);border:1px solid var(--border);display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit"><div style="width:48px;height:48px;border-radius:12px;background:#D1FAE5;display:flex;align-items:center;justify-content:center;font-size:24px">💬</div><div><div style="font-weight:600">WhatsApp</div><div style="color:var(--text-sec);font-size:14px">שלחו לנו הודעה</div></div></a>
+    <div style="background:var(--bg-card);border-radius:var(--r);padding:20px;box-shadow:var(--sh);border:1px solid var(--border);display:flex;align-items:center;gap:14px"><div style="width:48px;height:48px;border-radius:12px;background:#FFF5E5;display:flex;align-items:center;justify-content:center;font-size:24px">📍</div><div><div style="font-weight:600">כתובת</div><div style="color:var(--text-sec);font-size:14px">${esc(C.address)}</div></div></div>
   </div>
   <div class="tk-form"><h2>השאירו פרטים</h2><div class="sub">ונחזור אליכם בהקדם</div>
     <form onsubmit="subCon(event)">
